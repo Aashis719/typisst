@@ -9,8 +9,8 @@
   --tf-text: #181a1f;
   --tf-text-muted: #6b7280;
   --tf-text-dim: #9ca3af;
-  --tf-accent: #c99a06;
-  --tf-accent-fg: #111317;
+    --tf-accent: #fb7185;
+  --tf-accent-fg: #181a1f;
   --tf-error: #dc2626;
   --tf-error-extra: #991b1b;
   --tf-success: #16a34a;
@@ -26,7 +26,7 @@
   --tf-text: #eceef2;
   --tf-text-muted: #8b919d;
   --tf-text-dim: #5c616c;
-  --tf-accent: #e2b714;
+  --tf-accent: #fb7185;
   --tf-accent-fg: #181a1e;
   --tf-error: #ef4444;
   --tf-error-extra: #b91c1c;

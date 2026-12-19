@@ -21,7 +21,7 @@ export const FONT_SIZES = [
 
 export const DEFAULT_SETTINGS = {
   theme: 'dark',
-  accentColor: 'gold',
+  accentColor: 'coral',
   fontFamily: 'JetBrains Mono',
   fontSize: 'md',
   defaultMode: 'time',
